@@ -1,11 +1,12 @@
 {
-  "versionCode": 27,
-  "versionName": "0.25.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.25.0.apk",
-  "size": 5584483,
-  "sha256": "378fbc48c6d27f1e709b40f69e033322f760f0574e45ed84bb9f57b03ca33f8f",
+  "versionCode": 29,
+  "versionName": "0.27.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.27.0.apk",
+  "size": 5588579,
+  "sha256": "6a85748da09f96c6e77aa19e51e8cdea12eeb5e92d102fab8abe893ba6875432",
   "notes": [
-    "Tap a week on My rides to see your rides for each day",
-    "Clearer buttons at the top of Settings in light mode"
+    "\"Overlay transparency\" in Settings replaces \"See-through ride bar\", and now also sets the panels on the ride screen",
+    "Riders who haven't picked a theme now get the dark one",
+    "Tropical coast runs more smoothly in the jungle, and the beach bends around the water more naturally"
   ]
 }
