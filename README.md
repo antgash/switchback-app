@@ -62,10 +62,10 @@ The riders and rides in these pictures are made up.
 ## Your first ride
 
 1. Open **Settings** and tap **Ride the bike check**. It's one mile and never sets the resistance above 35.
-2. Turn on automatic resistance and keep a hand near the knob. Turning the knob should make Switchback stop adjusting until you tap **Resume auto**. **Stop auto** also stops it.
+2. Turn on automatic resistance and keep a hand near the knob. Turning the knob makes Switchback stop adjusting until you tap **Resume auto**. **Stop auto** also stops it.
 3. If hills feel too easy or too hard, change **Flat road resistance**, **Hill strength** and **Resistance limit** in Settings.
 
-**This app moves the bike's resistance motor.** Automatic resistance has worked on a real Bike+, but turning the knob to take over has only been confirmed with a simulated bike. Start gently, and use the app at your own risk.
+**This app moves the bike's resistance motor.** Automatic resistance, taking over with the knob and turning auto back on have all worked on a real Bike+. Start gently, and use the app at your own risk.
 
 ## Updates
 
