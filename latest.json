@@ -1,12 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "0.21.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.21.0.apk",
+  "versionCode": 24,
+  "versionName": "0.22.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.22.0.apk",
   "size": 4592437,
-  "sha256": "8e92b05bfa90398194905f7430182054b4073e317ecbb2b8200c683a003444ce",
+  "sha256": "ae3b927a72d9000644343ac61fab97174d4fa2c131c26fffe178be5cccb7a60a",
   "notes": [
-    "Rabbits and arctic foxes turn up about 1.5 times as often, and now and then stop, look around and run on",
-    "Graveyard: hands burst out of the ground in front of tombstones, and a rare werewolf prowls on all fours or upright, howling and roaring",
-    "Robot wasteland: very occasionally, someone on fire runs screaming across the road"
+    "Robot wasteland: people on fire have a new scream, once each as they run by, in four different voices"
   ]
 }
