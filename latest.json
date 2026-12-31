@@ -1,12 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "0.24.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.24.0.apk",
-  "size": 5580387,
-  "sha256": "7c679209ea493bff433045976e109c15a87edb23aac5462d7700b3954fd24974",
+  "versionCode": 27,
+  "versionName": "0.25.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.25.0.apk",
+  "size": 5584483,
+  "sha256": "378fbc48c6d27f1e709b40f69e033322f760f0574e45ed84bb9f57b03ca33f8f",
   "notes": [
-    "New scenery: Tropical coast, a palm beach that climbs into a jungle, with dolphins, tropical birds, sloths and black panthers",
-    "Tropical coast has its own steel drum music, and a finish line with hula dancers and tiki torches",
-    "In the light theme, the shuffle, minus and plus buttons on the route screen are easier to see"
+    "Tap a week on My rides to see your rides for each day",
+    "Clearer buttons at the top of Settings in light mode"
   ]
 }
