@@ -1,12 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "0.27.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.27.0.apk",
+  "versionCode": 30,
+  "versionName": "0.28.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.28.0.apk",
   "size": 5588579,
-  "sha256": "6a85748da09f96c6e77aa19e51e8cdea12eeb5e92d102fab8abe893ba6875432",
+  "sha256": "5859c759e293f476b5995152e9f86fea41a295598e1c98e8d8195121e7cc7259",
   "notes": [
-    "\"Overlay transparency\" in Settings replaces \"See-through ride bar\", and now also sets the panels on the ride screen",
-    "Riders who haven't picked a theme now get the dark one",
-    "Tropical coast runs more smoothly in the jungle, and the beach bends around the water more naturally"
+    "Tropical coast: the water now curves away from the road well before the jungle, with palms on both sides and a level tree line",
+    "Palm trees left of the road no longer bounce as you ride past"
   ]
 }
