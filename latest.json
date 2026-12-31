@@ -1,12 +1,13 @@
 {
-  "versionCode": 17,
-  "versionName": "0.15.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.15.0.apk",
-  "size": 2185388,
-  "sha256": "86f4a32c87abe87ba8d4459af485f1792d45ad363a905ca02b63073eac1708fe",
+  "versionCode": 18,
+  "versionName": "0.16.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.16.0.apk",
+  "size": 2201772,
+  "sha256": "9e6291db8ab8733d3705d14c74fc5700a7987a637a6fe8f9492f5e0976a3da0d",
   "notes": [
-    "Dragon volcano is now a fantasy realm: orcs, humans, elves, dwarves and a wizard walk beside the road, stop to stare and sometimes fight in it, and halflings peek out from behind rocks",
-    "Fewer dragons, plus camp fires, banners, rune stones and a dark fortress",
-    "The screen can turn off about 10 minutes after your last touch or pedaling. It stays on while you ride"
+    "Each scene has its own chill 8-bit music that keeps changing as you ride",
+    "Sound effects match what happens on the road, and are quieter when farther away",
+    "Music and effects go quiet while a video or other music plays",
+    "Separate volumes in Settings, and a sound button on the ride screen"
   ]
 }
