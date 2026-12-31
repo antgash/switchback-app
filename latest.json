@@ -1,12 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "0.19.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.19.0.apk",
-  "size": 4111284,
-  "sha256": "53cd32a137e0db1b7f3d29d346c544944c381d1d56dd9821b883a05d11a6d9f8",
+  "versionCode": 22,
+  "versionName": "0.20.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.20.0.apk",
+  "size": 4460588,
+  "sha256": "e3686e2c642dfd54eb4d94650e6905ec1e5ca939167442542bcd1c09a11fc0bf",
   "notes": [
-    "Dragon volcano: the dragon is smaller at its closest and stays fully in the sky",
-    "Dragon volcano: some fights now end with a winner",
-    "Every scene: no more strip of sky under the mountains on downhills"
+    "Dragon volcano: five wizards cast lightning, firebolts and ice shards, each with its own sound",
+    "Dragon volcano: wizard duels across the road, and more fights decided close to you",
+    "Dragon volcano: fallen fighters and the ground under them no longer flicker as you ride past"
   ]
 }
