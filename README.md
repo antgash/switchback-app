@@ -2,7 +2,7 @@
 
 Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's resistance rises on the climbs and eases on the descents while you ride a virtual road.
 
-**[Download Switchback 0.17.0](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.17.0.apk)**
+**[Download Switchback 0.18.0](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.18.0.apk)**
 
 > **Switchback isn't made, endorsed or supported by Peloton, and has no connection to Peloton or Grupetto.** Peloton and Bike+ are trademarks of Peloton Interactive, Inc.
 
@@ -13,6 +13,7 @@ Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's
 - **Automatic resistance that follows the hills.** It moves one level at a time and never goes above the limit you set. It's off until you turn it on.
 - **Routes for any distance.** Five are always there, and six fresh ones run from easy to hard. Shuffle the fresh ones, or save one you like.
 - **Pixel art scenery.** Ride through sunny countryside, or past yetis, skeletons, robots in a ruined city, or orcs, elves and wizards below a dragon's volcano.
+- **A finish line for every ride,** with a cheering crowd to match the scene.
 - **Music and sound effects for every scene.** They go quiet while a video or other music plays.
 - **Video while you ride.** Open another app and the ride shrinks to a slim, see-through bar on top.
 - **Up to seven riders,** each with their own pixel character, settings, routes and ride history.
@@ -51,7 +52,7 @@ The riders and rides in these pictures are made up.
 
 1. On the bike, turn on **USB debugging**. OpenPelo's **Developer Mode Guide** shows how. Connect the bike to your computer and tap **Allow** on the bike.
 2. In OpenPelo, install **Grupetto** if you don't have it. Open it on the bike once and allow what it asks for.
-3. [Download Switchback](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.17.0.apk) to your computer.
+3. [Download Switchback](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.18.0.apk) to your computer.
 4. In OpenPelo, click **Install local APK** and choose that file.
 
 ## Set up Grupetto

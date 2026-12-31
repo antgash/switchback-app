@@ -1,11 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "0.17.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.17.0.apk",
-  "size": 2468082,
-  "sha256": "571e474cc2fe3d1028b8178e6ba395bf3ddb97e43cfd23398261d83ba13223ce",
+  "versionCode": 20,
+  "versionName": "0.18.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.18.0.apk",
+  "size": 4136006,
+  "sha256": "92993e1cc49500084f8613f39e7e0a396320c32f8a1553388317452e0f381b3f",
   "notes": [
-    "The dragon in Dragon volcano now flies off into the distance: it gets smaller and darker, passes behind the volcano, and takes its time coming back",
-    "New music for Graveyard, Robot wasteland and Dragon volcano"
+    "A finish line in every scene, with a celebrating crowd. Then choose Close or See ride details",
+    "Three new robot designs, and the spider robot waits at the finish",
+    "Yetis of different sizes and looks, with white rabbits and arctic foxes in the snow",
+    "Rabbits and a rare turtle on Sunny day",
+    "Goblins that giggle or hiss in the graveyard"
   ]
 }
