@@ -1,13 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "0.16.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.16.0.apk",
-  "size": 2201772,
-  "sha256": "9e6291db8ab8733d3705d14c74fc5700a7987a637a6fe8f9492f5e0976a3da0d",
+  "versionCode": 19,
+  "versionName": "0.17.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.17.0.apk",
+  "size": 2468082,
+  "sha256": "571e474cc2fe3d1028b8178e6ba395bf3ddb97e43cfd23398261d83ba13223ce",
   "notes": [
-    "Each scene has its own chill 8-bit music that keeps changing as you ride",
-    "Sound effects match what happens on the road, and are quieter when farther away",
-    "Music and effects go quiet while a video or other music plays",
-    "Separate volumes in Settings, and a sound button on the ride screen"
+    "The dragon in Dragon volcano now flies off into the distance: it gets smaller and darker, passes behind the volcano, and takes its time coming back",
+    "New music for Graveyard, Robot wasteland and Dragon volcano"
   ]
 }
