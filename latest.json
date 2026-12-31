@@ -1,12 +1,12 @@
 {
-  "versionCode": 22,
-  "versionName": "0.20.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.20.0.apk",
-  "size": 4460588,
-  "sha256": "e3686e2c642dfd54eb4d94650e6905ec1e5ca939167442542bcd1c09a11fc0bf",
+  "versionCode": 23,
+  "versionName": "0.21.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.21.0.apk",
+  "size": 4592437,
+  "sha256": "8e92b05bfa90398194905f7430182054b4073e317ecbb2b8200c683a003444ce",
   "notes": [
-    "Dragon volcano: five wizards cast lightning, firebolts and ice shards, each with its own sound",
-    "Dragon volcano: wizard duels across the road, and more fights decided close to you",
-    "Dragon volcano: fallen fighters and the ground under them no longer flicker as you ride past"
+    "Rabbits and arctic foxes turn up about 1.5 times as often, and now and then stop, look around and run on",
+    "Graveyard: hands burst out of the ground in front of tombstones, and a rare werewolf prowls on all fours or upright, howling and roaring",
+    "Robot wasteland: very occasionally, someone on fire runs screaming across the road"
   ]
 }
