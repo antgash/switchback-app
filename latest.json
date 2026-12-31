@@ -1,14 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "0.18.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.18.0.apk",
-  "size": 4136006,
-  "sha256": "92993e1cc49500084f8613f39e7e0a396320c32f8a1553388317452e0f381b3f",
+  "versionCode": 21,
+  "versionName": "0.19.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.19.0.apk",
+  "size": 4111284,
+  "sha256": "53cd32a137e0db1b7f3d29d346c544944c381d1d56dd9821b883a05d11a6d9f8",
   "notes": [
-    "A finish line in every scene, with a celebrating crowd. Then choose Close or See ride details",
-    "Three new robot designs, and the spider robot waits at the finish",
-    "Yetis of different sizes and looks, with white rabbits and arctic foxes in the snow",
-    "Rabbits and a rare turtle on Sunny day",
-    "Goblins that giggle or hiss in the graveyard"
+    "Dragon volcano: the dragon is smaller at its closest and stays fully in the sky",
+    "Dragon volcano: some fights now end with a winner",
+    "Every scene: no more strip of sky under the mountains on downhills"
   ]
 }
