@@ -2,7 +2,7 @@
 
 Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's resistance rises on the climbs and eases on the descents while you ride a virtual road.
 
-**[Download Switchback 0.12.0](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.12.0.apk)**
+**[Download Switchback 0.13.0](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.13.0.apk)**
 
 > **Switchback isn't made, endorsed or supported by Peloton, and has no connection to Peloton or Grupetto.** Peloton and Bike+ are trademarks of Peloton Interactive, Inc.
 
@@ -19,7 +19,7 @@ Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's
 
 ## Scenery
 
-Pick a different one whenever you like, even in the middle of a ride.
+Pick a different one whenever you like, even in the middle of a ride. No two rides look the same.
 
 <!-- scenes -->
 | | |
@@ -50,7 +50,7 @@ The riders and rides in these pictures are made up.
 
 1. On the bike, turn on **USB debugging**. OpenPelo's **Developer Mode Guide** shows how. Connect the bike to your computer and tap **Allow** on the bike.
 2. In OpenPelo, install **Grupetto** if you don't have it. Open it on the bike once and allow what it asks for.
-3. [Download Switchback](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.12.0.apk) to your computer.
+3. [Download Switchback](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.13.0.apk) to your computer.
 4. In OpenPelo, click **Install local APK** and choose that file.
 
 ## Set up Grupetto

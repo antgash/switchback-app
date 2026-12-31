@@ -1,11 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "0.12.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.12.0.apk",
+  "versionCode": 15,
+  "versionName": "0.13.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.13.0.apk",
   "size": 1338831,
-  "sha256": "20c45f9a72e162824e0dc656be9c02008d764895b4aabcfde6b38d3cab70b969",
+  "sha256": "3fc5956459d9251258018165c36a670108ec1a7943016f3582f33b1cf32e52a4",
   "notes": [
-    "New scene: Robot wasteland, a ruined city with laser-firing robots",
-    "Watch for giant spider robots and a flying saucer"
+    "Every ride now has its own random scenery, in all five scenes",
+    "Creatures, spider robots and flying saucers turn up at uneven times and behave differently",
+    "The spider robot has a darker metal back, and the flying saucer is a bit smaller"
   ]
 }
