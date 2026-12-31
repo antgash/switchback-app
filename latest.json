@@ -1,13 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "0.11.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.11.0.apk",
-  "size": 948035,
-  "sha256": "ae030ac01c013d51c77cf7be8e563a30b221e413f4f564a58ad79f548e0376f9",
+  "versionCode": 14,
+  "versionName": "0.12.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.12.0.apk",
+  "size": 1338831,
+  "sha256": "20c45f9a72e162824e0dc656be9c02008d764895b4aabcfde6b38d3cab70b969",
   "notes": [
-    "Check for updates and install them from Settings",
-    "Rides move faster and respond quicker when you push harder",
-    "Edit riders, with 12 pixel icons and 16 colors",
-    "The original smooth background is gone; Sunny day is the default"
+    "New scene: Robot wasteland, a ruined city with laser-firing robots",
+    "Watch for giant spider robots and a flying saucer"
   ]
 }

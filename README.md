@@ -2,7 +2,7 @@
 
 Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's resistance rises on the climbs and eases on the descents while you ride a virtual road.
 
-**[Download Switchback 0.11.0](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.11.0.apk)**
+**[Download Switchback 0.12.0](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.12.0.apk)**
 
 > **Switchback isn't made, endorsed or supported by Peloton, and has no connection to Peloton or Grupetto.** Peloton and Bike+ are trademarks of Peloton Interactive, Inc.
 
@@ -12,7 +12,7 @@ Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's
 
 - **Automatic resistance that follows the hills.** It moves one level at a time and never goes above the limit you set. It's off until you turn it on.
 - **Routes for any distance.** Five are always there, and six fresh ones run from easy to hard. Shuffle the fresh ones, or save one you like.
-- **Pixel art scenery.** Ride through sunny countryside, or past yetis, dragons, or ghosts and skeletons.
+- **Pixel art scenery.** Ride through sunny countryside, or past yetis, dragons, skeletons, or robots in a ruined city.
 - **Video while you ride.** Open another app and the ride shrinks to a slim, see-through bar on top.
 - **Up to seven riders,** each with their own pixel character, settings, routes and ride history.
 - **Ride files** saved on the bike in `Download/Switchback`, in the TCX format that Strava and others can import.
@@ -26,6 +26,7 @@ Pick a different one whenever you like, even in the middle of a ride.
 |---|---|
 | ![Sunny day](docs/scene-sunny-day.png)<br>**Sunny day** | ![Yeti woods](docs/scene-yeti-woods.png)<br>**Yeti woods** |
 | ![Dragon volcano](docs/scene-dragon-volcano.png)<br>**Dragon volcano** | ![Graveyard](docs/scene-graveyard.png)<br>**Graveyard** |
+| ![Robot wasteland](docs/scene-robot-wasteland.png)<br>**Robot wasteland** |  |
 <!-- /scenes -->
 
 ## Riders
@@ -49,7 +50,7 @@ The riders and rides in these pictures are made up.
 
 1. On the bike, turn on **USB debugging**. OpenPelo's **Developer Mode Guide** shows how. Connect the bike to your computer and tap **Allow** on the bike.
 2. In OpenPelo, install **Grupetto** if you don't have it. Open it on the bike once and allow what it asks for.
-3. [Download Switchback](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.11.0.apk) to your computer.
+3. [Download Switchback](https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.12.0.apk) to your computer.
 4. In OpenPelo, click **Install local APK** and choose that file.
 
 ## Set up Grupetto
