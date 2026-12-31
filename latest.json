@@ -1,12 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "0.13.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.13.0.apk",
-  "size": 1338831,
-  "sha256": "3fc5956459d9251258018165c36a670108ec1a7943016f3582f33b1cf32e52a4",
+  "versionCode": 17,
+  "versionName": "0.15.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.15.0.apk",
+  "size": 2185388,
+  "sha256": "86f4a32c87abe87ba8d4459af485f1792d45ad363a905ca02b63073eac1708fe",
   "notes": [
-    "Every ride now has its own random scenery, in all five scenes",
-    "Creatures, spider robots and flying saucers turn up at uneven times and behave differently",
-    "The spider robot has a darker metal back, and the flying saucer is a bit smaller"
+    "Dragon volcano is now a fantasy realm: orcs, humans, elves, dwarves and a wizard walk beside the road, stop to stare and sometimes fight in it, and halflings peek out from behind rocks",
+    "Fewer dragons, plus camp fires, banners, rune stones and a dark fortress",
+    "The screen can turn off about 10 minutes after your last touch or pedaling. It stays on while you ride"
   ]
 }
