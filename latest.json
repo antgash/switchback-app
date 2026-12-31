@@ -1,10 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "0.22.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.22.0.apk",
-  "size": 4592437,
-  "sha256": "ae3b927a72d9000644343ac61fab97174d4fa2c131c26fffe178be5cccb7a60a",
+  "versionCode": 26,
+  "versionName": "0.24.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.24.0.apk",
+  "size": 5580387,
+  "sha256": "7c679209ea493bff433045976e109c15a87edb23aac5462d7700b3954fd24974",
   "notes": [
-    "Robot wasteland: people on fire have a new scream, once each as they run by, in four different voices"
+    "New scenery: Tropical coast, a palm beach that climbs into a jungle, with dolphins, tropical birds, sloths and black panthers",
+    "Tropical coast has its own steel drum music, and a finish line with hula dancers and tiki torches",
+    "In the light theme, the shuffle, minus and plus buttons on the route screen are easier to see"
   ]
 }
