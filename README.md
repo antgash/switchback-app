@@ -81,6 +81,12 @@ Your riders and rides stay. Don't uninstall the old version first, because that 
 - **Display over other apps** is needed for the ride bar on top of a video.
 - **Notification access** is optional. Android requires it to show song names. Switchback doesn't read your notifications.
 
+## Support Switchback
+
+Switchback is free, and every feature works whether or not you chip in. If you enjoy your rides and want to help, you can leave a tip on Venmo:
+
+<a href="https://venmo.com/u/switchback-app"><img src="docs/support.png" alt="Support Switchback on Venmo" width="255"></a>
+
 ## Using and sharing
 
 Switchback is free to use, but it is **not open source**. You may install and ride with it. You may not copy, change, republish or reuse the app or its artwork. To share it, send people the link to this page. See [LICENSE](LICENSE).
