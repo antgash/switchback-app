@@ -1,10 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "0.30.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.30.0.apk",
+  "versionCode": 33,
+  "versionName": "0.31.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.31.0.apk",
   "size": 5592748,
-  "sha256": "23a3aeb4bba9845e0ceda4e30ddecd267a67dee5ae4bf6864c3fe95c4fb28756",
+  "sha256": "be3cec1cfa711ed67dd14458a6381545c9c9de342ff007bb839d7845447d357b",
   "notes": [
-    "The pause box has a Settings button, so you can change settings in the middle of a ride and go back to it"
+    "Hold a finger on the road during a ride to hide everything except the scenery; tap once to bring it all back"
   ]
 }
