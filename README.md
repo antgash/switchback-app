@@ -16,7 +16,7 @@ Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's
 - **A finish line for every ride,** with a cheering crowd to match the scene.
 - **Music and sound effects for every scene.** They go quiet while a video or other music plays.
 - **Video while you ride.** Open another app and the ride shrinks to a slim, see-through bar on top.
-- **Up to seven riders,** each with their own pixel character, settings, routes and ride history by week and day.
+- **Up to seven rider profiles,** each with their own pixel character, settings, routes and ride history by week and day.
 - **Ride files** saved on the bike in `Download/Switchback`, in the TCX format that Strava and others can import.
 
 ## Scenery
