@@ -1,10 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "0.31.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.31.0.apk",
+  "versionCode": 34,
+  "versionName": "0.32.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.32.0.apk",
   "size": 5592748,
-  "sha256": "be3cec1cfa711ed67dd14458a6381545c9c9de342ff007bb839d7845447d357b",
+  "sha256": "f4904e6e06a0bc298caa9bcc85fa9aa6bc1873c29cfe134d31799b9325d681f0",
   "notes": [
-    "Hold a finger on the road during a ride to hide everything except the scenery; tap once to bring it all back"
+    "Tropical coast: about half of the rides now turn into the jungle near the end and finish there, party and all",
+    "Tropical coast: sand no longer covers part of the water on short, gentle routes"
   ]
 }
