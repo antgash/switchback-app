@@ -1,10 +1,10 @@
 {
-  "versionCode": 31,
-  "versionName": "0.29.0",
-  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.29.0.apk",
-  "size": 5588652,
-  "sha256": "f90bac137f9938650bdc1b001848d75671b0d85575cea7d426d4e5134078855d",
+  "versionCode": 32,
+  "versionName": "0.30.0",
+  "apk": "https://raw.githubusercontent.com/antgash/switchback-app/main/downloads/switchback-0.30.0.apk",
+  "size": 5592748,
+  "sha256": "23a3aeb4bba9845e0ceda4e30ddecd267a67dee5ae4bf6864c3fe95c4fb28756",
   "notes": [
-    "New rider character: a tiki mask. Pick it in Edit profile"
+    "The pause box has a Settings button, so you can change settings in the middle of a ride and go back to it"
   ]
 }
