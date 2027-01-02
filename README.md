@@ -22,6 +22,8 @@ Hill workouts for the Peloton Bike+. Pick a distance and a route, and the bike's
 
 ## Scenery
 
+![A ride through several sceneries](docs/ride.gif)
+
 Pick a different one whenever you like, even in the middle of a ride. No two rides look the same.
 
 <!-- scenes -->
